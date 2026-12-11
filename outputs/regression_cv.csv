@@ -1,0 +1,9 @@
+model,cv_MAE,cv_MAE_sd
+Baseline: strength + source mean,2.942,0.313
+Boosting (depth=2),2.948,0.21
+Boosting (depth=3),2.982,0.211
+Ridge (alpha=1000),3.141,0.345
+Ridge (alpha=300),3.195,0.405
+Ridge (alpha=3000),3.213,0.363
+Ridge (alpha=100),3.384,0.52
+Ridge (alpha=10),4.086,0.857

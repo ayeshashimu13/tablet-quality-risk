@@ -1,0 +1,212 @@
+batch,driver_1,driver_2,driver_3
+795,API source 5 (+0.16),Tablet core strength (tensile) (+0.15),Tablet strength (mg) (+0.09)
+796,Tablet core strength (tensile) (+0.17),API source 5 (+0.16),Press yield % (+0.11)
+797,API source 5 (+0.16),Tablet core strength (tensile) (+0.15),Press yield % (+0.11)
+798,Tablet core strength (tensile) (+0.18),API source 5 (+0.16),Speed changes per hour (+0.11)
+799,Press force (mean) (+0.47),Tablet strength (mg) (+0.47),Fill depth (mean) (+0.31)
+800,Tablet strength (mg) (+0.47),Press force (mean) (+0.39),Fill depth (mean) (+0.31)
+801,Tablet strength (mg) (+0.47),Press force (mean) (+0.44),Fill depth (mean) (+0.32)
+802,Tablet core strength (tensile) (+0.16),Press force (mean) (+0.15),"Earlier batches, same lactose lot: no data yet (+0.10)"
+803,Press force (mean) (+0.17),Tablet core strength (tensile) (+0.13),Fill depth (mean) (+0.10)
+804,Press force (mean) (+0.15),Tablet core strength (tensile) (+0.15),"Earlier batches, same lactose lot: no data yet (+0.10)"
+805,Tablet core strength (tensile) (+0.18),Set tablet height (+0.11),"Earlier batches, same lactose lot: no data yet (+0.10)"
+806,Tablet core strength (tensile) (+0.19),Press yield % (+0.13),Set tablet height (+0.12)
+807,Tablet core strength (tensile) (+0.19),Press yield % (+0.12),Set tablet height (+0.11)
+808,Tablet core strength (tensile) (+0.19),Press force (mean) (+0.11),Set tablet height (+0.10)
+809,Tablet core strength (tensile) (+0.18),Press yield % (+0.13),Set tablet height (+0.11)
+810,Tablet core strength (tensile) (+0.18),Press force (mean) (+0.12),"Earlier batches, same lactose lot: no data yet (+0.10)"
+811,API source 5 (+0.16),Press force (mean) (+0.15),Tablet core strength (tensile) (+0.12)
+812,API source 5 (+0.16),Tablet core strength (tensile) (+0.16),Press force (mean) (+0.14)
+813,API source 5 (+0.16),Tablet core strength (tensile) (+0.16),Press yield % (+0.15)
+814,Tablet core strength (tensile) (+0.17),API source 5 (+0.16),Press force (mean) (+0.15)
+815,Tablet core strength (tensile) (+0.17),API source 5 (+0.16),Press yield % (+0.14)
+816,Tablet core strength (tensile) (+0.16),API source 5 (+0.16),Press force (mean) (+0.12)
+817,Tablet core strength (tensile) (+0.16),API source 5 (+0.16),Set tablet height (+0.12)
+818,API source 5 (+0.16),Tablet core strength (tensile) (+0.15),Press force (mean) (+0.11)
+819,Tablet core strength (tensile) (+0.19),API source 5 (+0.16),Set tablet height (+0.12)
+820,Tablet core strength (tensile) (+0.12),"Earlier batches, same SMCC lot (+0.11)","Earlier batches, same lactose lot: no data yet (+0.10)"
+821,Press force (mean) (+0.14),Press yield % (+0.11),"Earlier batches, same SMCC lot (+0.11)"
+822,Tablet core strength (tensile) (+0.14),Press yield % (+0.12),"Earlier batches, same lactose lot: no data yet (+0.10)"
+823,Press yield % (+0.16),Tablet core strength (tensile) (+0.15),"Waste per 1,000 tablets (+0.10)"
+824,Tablet core strength (tensile) (+0.12),"Earlier batches, same lactose lot: no data yet (+0.10)",Press yield % (+0.10)
+825,Press yield % (+0.11),Tablet core strength (tensile) (+0.10),"Earlier batches, same lactose lot: no data yet (+0.10)"
+826,Tablet core strength (tensile) (+0.17),"Earlier batches, same lactose lot: no data yet (+0.10)",Tablet strength (mg) (+0.09)
+827,Tablet core strength (tensile) (+0.17),Press yield % (+0.13),"Earlier batches, same lactose lot: no data yet (+0.10)"
+828,Press force wobble (+0.15),Time with force off target (+0.14),SREL wobble (near worst) (+0.14)
+829,SREL wobble (near worst) (+0.15),SREL wobble (mean) (+0.11),Press yield % (+0.10)
+830,SREL wobble (near worst) (+0.16),SREL wobble (mean) (+0.12),"Earlier batches, same lactose lot: no data yet (+0.10)"
+831,"Earlier batches, same lactose lot: no data yet (+0.10)",Batch size (+0.08),Press running hours (+0.07)
+832,SREL wobble (near worst) (+0.16),Press force (mean) (+0.14),SREL wobble (mean) (+0.12)
+833,SREL wobble (near worst) (+0.15),Press yield % (+0.14),SREL wobble (mean) (+0.11)
+834,SREL wobble (near worst) (+0.15),SREL wobble (mean) (+0.11),Press yield % (+0.11)
+835,"Earlier batches, same lactose lot: no data yet (+0.10)",Batch size (+0.08),Press running hours (+0.08)
+836,Time with force off target (+0.25),SREL wobble (near worst) (+0.15),Press force wobble (+0.14)
+837,Time with force off target (+0.15),"Earlier batches, same lactose lot: no data yet (+0.10)",Press yield % (+0.08)
+838,Tablet strength (mg) (+0.47),Fill depth (mean) (+0.31),Press force (mean) (+0.26)
+839,Tablet strength (mg) (+0.47),Fill depth (mean) (+0.32),Set tablet height (+0.23)
+840,SREL wobble (near worst) (+0.16),"Recent batches, same strength (+0.16)",Press force (mean) (+0.14)
+841,"Recent batches, same strength (+0.23)",Tablet core strength (tensile) (+0.17),SREL wobble (near worst) (+0.13)
+842,"Recent batches, same strength (+0.17)",Press yield % (+0.16),Tablet core strength (tensile) (+0.16)
+843,"Recent batches, same strength (+0.17)",Tablet core strength (tensile) (+0.16),"Earlier batches, same lactose lot: no data yet (+0.10)"
+844,"Recent batches, same strength (+0.17)",Press yield % (+0.16),Tablet core strength (tensile) (+0.14)
+845,"Recent batches, same strength (+0.17)",Tablet core strength (tensile) (+0.15),"Earlier batches, same lactose lot: no data yet (+0.10)"
+846,"Recent batches, same strength (+0.17)",SREL wobble (near worst) (+0.13),"Earlier batches, same lactose lot: no data yet (+0.10)"
+847,Tablet core strength (tensile) (+0.18),"Recent batches, same strength (+0.17)","Earlier batches, same lactose lot: no data yet (+0.10)"
+848,"Recent batches, same strength (+0.17)",Tablet core strength (tensile) (+0.11),"Earlier batches, same lactose lot: no data yet (+0.10)"
+849,"Recent batches, same strength (+0.17)",Tablet core strength (tensile) (+0.15),"Earlier batches, same lactose lot: no data yet (+0.10)"
+850,Batch size (+0.08),SMCC filler water (+0.08),SREL wobble (near worst) (+0.07)
+851,Start-up waste (+0.09),Batch size (+0.08),SMCC filler water (+0.08)
+852,"Waste per 1,000 tablets (+0.08)",Batch size (+0.08),SMCC filler water (+0.08)
+853,Batch size (+0.08),SMCC filler water (+0.08),"Earlier batches, same SMCC lot: no data yet (+0.06)"
+854,"Waste per 1,000 tablets (+0.08)",Batch size (+0.08),SMCC filler water (+0.08)
+855,"Waste per 1,000 tablets (+0.10)",Batch size (+0.08),SMCC filler water (+0.08)
+856,Tablet core strength (tensile) (+0.18),API source 5 (+0.16),Set tablet height (+0.11)
+857,Tablet core strength (tensile) (+0.21),API source 5 (+0.16),Set tablet height (+0.13)
+858,Tablet core strength (tensile) (+0.21),API source 5 (+0.16),"Recent batches, same strength (+0.12)"
+859,Tablet core strength (tensile) (+0.19),API source 5 (+0.16),Set tablet height (+0.11)
+860,Tablet core strength (tensile) (+0.16),API source 5 (+0.16),Set tablet height (+0.11)
+861,API coarse particles (90%): no data yet (+0.13),API water: no data yet (+0.13),API fine particles (10%): no data yet (+0.13)
+862,API coarse particles (90%): no data yet (+0.13),API water: no data yet (+0.13),API fine particles (10%): no data yet (+0.13)
+863,API median particle: no data yet (+0.13),API water: no data yet (+0.13),API fine particles (10%): no data yet (+0.13)
+864,API fine particles (10%): no data yet (+0.13),API water: no data yet (+0.13),API median particle: no data yet (+0.13)
+865,API median particle: no data yet (+0.13),API water: no data yet (+0.13),API fine particles (10%): no data yet (+0.13)
+866,API water: no data yet (+0.13),API fine particles (10%): no data yet (+0.13),API median particle: no data yet (+0.13)
+867,Time with force off target (+0.30),Press force wobble (+0.15),API median particle: no data yet (+0.13)
+868,API fine particles (10%): no data yet (+0.13),API coarse particles (90%): no data yet (+0.13),API water: no data yet (+0.13)
+869,Time with force off target (+0.40),Press force wobble (+0.27),API median particle: no data yet (+0.13)
+870,"Recent batches, same strength (+0.21)",Tablet core strength (tensile) (+0.20),API coarse particles (90%): no data yet (+0.13)
+871,"Recent batches, same strength (+0.24)",Tablet core strength (tensile) (+0.22),API coarse particles (90%): no data yet (+0.13)
+872,"Recent batches, same strength (+0.23)",Tablet core strength (tensile) (+0.23),Set tablet height (+0.14)
+873,"Recent batches, same strength (+0.24)",Tablet core strength (tensile) (+0.21),API coarse particles (90%): no data yet (+0.13)
+874,"Recent batches, same strength (+0.26)",Tablet core strength (tensile) (+0.21),API coarse particles (90%): no data yet (+0.13)
+875,"Recent batches, same strength (+0.25)",Tablet core strength (tensile) (+0.19),Press force (mean) (+0.13)
+876,"Recent batches, same strength (+0.25)",Tablet core strength (tensile) (+0.18),Set tablet height (+0.13)
+877,"Recent batches, same strength (+0.25)",Tablet core strength (tensile) (+0.19),Set tablet height (+0.14)
+878,"Recent batches, same strength (+0.25)",Tablet core strength (tensile) (+0.21),Set tablet height (+0.15)
+879,Tablet strength (mg) (+0.47),Fill depth (mean) (+0.30),Press force (mean) (+0.28)
+880,Tablet strength (mg) (+0.47),Press force (mean) (+0.31),Fill depth (mean) (+0.29)
+881,Tablet strength (mg) (+0.47),Press force (mean) (+0.31),Fill depth (mean) (+0.29)
+882,Tablet strength (mg) (+0.47),Fill depth (mean) (+0.28),Press force (mean) (+0.28)
+883,Tablet strength (mg) (+0.47),Fill depth (mean) (+0.29),Set tablet height (+0.25)
+884,Tablet strength (mg) (+0.47),Fill depth (mean) (+0.29),Set tablet height (+0.25)
+885,Tablet strength (mg) (+0.47),Press force (mean) (+0.31),Fill depth (mean) (+0.28)
+886,"Recent batches, same strength (+0.21)",Tablet core strength (tensile) (+0.20),Press force (mean) (+0.11)
+887,Tablet core strength (tensile) (+0.19),"Recent batches, same strength (+0.19)",Press force (mean) (+0.11)
+888,Tablet core strength (tensile) (+0.20),"Recent batches, same strength (+0.15)",Press force (mean) (+0.10)
+889,Tablet core strength (tensile) (+0.21),API source 5 (+0.16),"Recent batches, same strength (+0.15)"
+890,"Recent batches, same strength (+0.16)",API source 5 (+0.16),Tablet core strength (tensile) (+0.15)
+891,Tablet core strength (tensile) (+0.23),"Recent batches, same strength (+0.18)",API source 5 (+0.16)
+892,Tablet core strength (tensile) (+0.20),"Recent batches, same strength (+0.17)",API source 5 (+0.16)
+893,Tablet core strength (tensile) (+0.18),API source 5 (+0.16),"Recent batches, same strength (+0.16)"
+894,API source 5 (+0.16),"Recent batches, same strength (+0.16)",Tablet core strength (tensile) (+0.15)
+895,Tablet core strength (tensile) (+0.20),API source 5 (+0.16),"Recent batches, same strength (+0.16)"
+896,Tablet core strength (tensile) (+0.22),API source 5 (+0.16),"Recent batches, same strength (+0.16)"
+897,Tablet core strength (tensile) (+0.23),API source 5 (+0.16),"Recent batches, same strength (+0.16)"
+898,Tablet core strength (tensile) (+0.17),API source 5 (+0.16),"Recent batches, same strength (+0.16)"
+899,Press force (mean) (+0.20),API source 5 (+0.16),"Recent batches, same strength (+0.16)"
+900,Press force (mean) (+0.18),API source 5 (+0.16),"Recent batches, same strength (+0.16)"
+901,Tablet core strength (tensile) (+0.18),API source 5 (+0.16),Press force (mean) (+0.15)
+902,Tablet core strength (tensile) (+0.19),API source 5 (+0.16),Press force (mean) (+0.12)
+903,Tablet core strength (tensile) (+0.18),API source 5 (+0.16),Press force (mean) (+0.12)
+904,Tablet core strength (tensile) (+0.19),API source 5 (+0.16),"Earlier batches, same lactose lot: no data yet (+0.10)"
+905,Tablet core strength (tensile) (+0.23),API source 5 (+0.16),"Earlier batches, same lactose lot: no data yet (+0.10)"
+906,Tablet core strength (tensile) (+0.25),API source 5 (+0.16),"Earlier batches, same lactose lot: no data yet (+0.10)"
+907,Tablet core strength (tensile) (+0.22),API source 5 (+0.16),"Earlier batches, same lactose lot: no data yet (+0.10)"
+908,Tablet strength (mg) (+0.47),Fill depth (mean) (+0.33),Press force (mean) (+0.27)
+909,Tablet strength (mg) (+0.47),Fill depth (mean) (+0.33),Press force (mean) (+0.25)
+910,"Earlier batches, same lactose lot: no data yet (+0.10)",Batch size (+0.08),Speed changes per hour (+0.08)
+911,Press yield % (+0.13),"Earlier batches, same lactose lot: no data yet (+0.10)","Waste per 1,000 tablets (+0.09)"
+912,Press yield % (+0.13),"Earlier batches, same lactose lot: no data yet (+0.10)",Batch size (+0.08)
+913,Press yield % (+0.12),"Earlier batches, same lactose lot: no data yet (+0.10)",Batch size (+0.08)
+914,Press yield % (+0.16),"Earlier batches, same lactose lot: no data yet (+0.10)","Waste per 1,000 tablets (+0.10)"
+915,Press yield % (+0.13),"Earlier batches, same lactose lot: no data yet (+0.10)",Batch size (+0.08)
+916,Press yield % (+0.10),"Earlier batches, same lactose lot: no data yet (+0.10)",Batch size (+0.08)
+917,Press force wobble (+0.18),Time with force off target (+0.14),"Earlier batches, same lactose lot: no data yet (+0.10)"
+918,SREL wobble (near worst) (+0.17),SREL wobble (mean) (+0.13),"Earlier batches, same lactose lot: no data yet (+0.10)"
+919,Tablet core strength (tensile) (+0.13),Press yield % (+0.12),SREL wobble (near worst) (+0.11)
+920,Tablet core strength (tensile) (+0.11),Press yield % (+0.11),"Earlier batches, same lactose lot: no data yet (+0.10)"
+921,Press yield % (+0.11),"Recent batches, same strength (+0.10)","Earlier batches, same lactose lot: no data yet (+0.10)"
+922,Tablet core strength (tensile) (+0.14),Time with force off target (+0.14),"Recent batches, same strength (+0.10)"
+923,Tablet core strength (tensile) (+0.18),Press yield % (+0.13),"Recent batches, same strength (+0.10)"
+924,Tablet core strength (tensile) (+0.11),"Recent batches, same strength (+0.10)","Earlier batches, same lactose lot: no data yet (+0.10)"
+925,Tablet core strength (tensile) (+0.13),Press yield % (+0.11),"Recent batches, same strength (+0.10)"
+926,Tablet core strength (tensile) (+0.20),Time with force off target (+0.17),Press force wobble (+0.15)
+927,"No. earlier batches, starch lot (+0.10)",Batch size (+0.08),"Waste per 1,000 tablets (+0.06)"
+928,"No. earlier batches, starch lot (+0.10)",Batch size (+0.08),SMCC filler tap density (+0.05)
+929,Ejection force (mean) (+0.46),Ejection force (max) (+0.27),Time with force off target (+0.13)
+930,Ejection force (mean) (+0.18),Press force wobble (+0.09),Press yield % (+0.09)
+931,Ejection force (mean) (+0.18),Press yield % (+0.08),Batch size (+0.08)
+932,Ejection force (mean) (+0.18),Press yield % (+0.09),Batch size (+0.08)
+933,Ejection force (mean) (+0.18),Press yield % (+0.13),"Waste per 1,000 tablets (+0.09)"
+934,Ejection force (mean) (+0.18),Press yield % (+0.09),Batch size (+0.08)
+935,SREL wobble (near worst) (+0.22),SREL wobble (mean) (+0.15),Press force (mean) (+0.14)
+936,SREL wobble (near worst) (+0.21),SREL wobble (mean) (+0.15),Tablet strength (mg) (+0.09)
+937,SREL wobble (near worst) (+0.21),SREL wobble (mean) (+0.15),Tablet core strength (tensile) (+0.13)
+938,Tablet core strength (tensile) (+0.18),SREL wobble (near worst) (+0.17),API source 5 (+0.16)
+939,SREL wobble (near worst) (+0.16),API source 5 (+0.16),Tablet core strength (tensile) (+0.15)
+940,Tablet core strength (tensile) (+0.16),API source 5 (+0.16),SREL wobble (near worst) (+0.16)
+941,API source 5 (+0.16),Tablet core strength (tensile) (+0.15),SREL wobble (near worst) (+0.15)
+942,API source 5 (+0.16),Tablet core strength (tensile) (+0.14),SREL wobble (near worst) (+0.13)
+943,Tablet strength (mg) (+0.47),Press force (mean) (+0.38),Time with force off target (+0.36)
+944,Tablet strength (mg) (+0.47),Press force (mean) (+0.34),Fill depth (mean) (+0.30)
+945,Tablet strength (mg) (+0.47),Press force (mean) (+0.34),Fill depth (mean) (+0.32)
+946,"Earlier batches, same lactose lot: no data yet (+0.10)",Press yield % (+0.08),Batch size (+0.08)
+947,"Earlier batches, same lactose lot: no data yet (+0.10)",Batch size (+0.08),Press force (mean) (+0.08)
+948,"Earlier batches, same lactose lot: no data yet (+0.10)","Waste per 1,000 tablets (+0.10)",Press force (mean) (+0.09)
+949,Press force (mean) (+0.13),"Earlier batches, same lactose lot: no data yet (+0.10)","Waste per 1,000 tablets (+0.08)"
+950,Time with force off target (+0.37),Press force wobble (+0.22),SREL wobble (near worst) (+0.20)
+951,SREL wobble (near worst) (+0.19),SREL wobble (mean) (+0.14),"Earlier batches, same lactose lot: no data yet (+0.10)"
+952,SREL wobble (near worst) (+0.19),SREL wobble (mean) (+0.14),"Earlier batches, same lactose lot: no data yet (+0.10)"
+953,SREL wobble (near worst) (+0.16),Tablet core strength (tensile) (+0.15),SREL wobble (mean) (+0.12)
+954,SREL wobble (near worst) (+0.20),"Recent batches, same strength (+0.16)",SREL wobble (mean) (+0.14)
+955,"Recent batches, same strength (+0.21)",SREL wobble (near worst) (+0.18),SREL wobble (mean) (+0.13)
+956,Time with force off target (+0.24),"Recent batches, same strength (+0.23)",Speed changes per hour (+0.19)
+957,"Recent batches, same strength (+0.23)",SREL wobble (mean) (+0.15),SREL wobble (near worst) (+0.14)
+958,"Recent batches, same strength (+0.23)",SREL wobble (near worst) (+0.23),Press yield % (+0.18)
+959,Tablet strength (mg) (+0.47),Fill depth (mean) (+0.31),Press force (mean) (+0.31)
+960,"Recent batches, same strength (+0.23)",SREL wobble (near worst) (+0.18),API source 5 (+0.16)
+961,"Recent batches, same strength (+0.23)",SREL wobble (near worst) (+0.17),Tablet core strength (tensile) (+0.17)
+962,"Recent batches, same strength (+0.23)",Tablet core strength (tensile) (+0.18),API source 5 (+0.16)
+963,"Recent batches, same strength (+0.23)",Tablet core strength (tensile) (+0.18),API source 5 (+0.16)
+964,"Recent batches, same strength (+0.23)",API source 5 (+0.16),SREL wobble (near worst) (+0.12)
+965,"Recent batches, same strength (+0.23)",API source 5 (+0.16),SREL wobble (near worst) (+0.13)
+966,"Recent batches, same strength (+0.24)",API source 5 (+0.16),Tablet core strength (tensile) (+0.16)
+967,Time with force off target (+0.31),"Recent batches, same strength (+0.24)",API source 5 (+0.16)
+968,Tablet strength (mg) (+0.47),Press force (mean) (+0.33),Set tablet height (+0.29)
+969,"Recent batches, same strength (+0.13)",Press yield % (+0.11),"Waste per 1,000 tablets (+0.09)"
+970,"Recent batches, same strength (+0.13)","Waste per 1,000 tablets (+0.11)","Earlier batches, same lactose lot: no data yet (+0.10)"
+971,"Recent batches, same strength (+0.13)","Earlier batches, same lactose lot: no data yet (+0.10)","Waste per 1,000 tablets (+0.08)"
+972,"Recent batches, same strength (+0.13)",Press yield % (+0.11),"Earlier batches, same lactose lot: no data yet (+0.10)"
+973,"Recent batches, same strength (+0.13)","Earlier batches, same lactose lot: no data yet (+0.10)","Waste per 1,000 tablets (+0.09)"
+974,"Recent batches, same strength (+0.22)",SREL wobble (near worst) (+0.16),Press force (mean) (+0.11)
+975,"Recent batches, same strength (+0.23)",Press yield % (+0.19),SREL wobble (near worst) (+0.13)
+976,"Recent batches, same strength (+0.27)",SREL wobble (near worst) (+0.12),Press yield % (+0.10)
+977,"Recent batches, same strength (+0.29)",Press yield % (+0.14),SREL wobble (near worst) (+0.11)
+978,"Recent batches, same strength (+0.31)",SREL wobble (near worst) (+0.11),"Earlier batches, same starch lot (+0.11)"
+979,"Recent batches, same strength (+0.35)",Press yield % (+0.18),SREL wobble (near worst) (+0.12)
+980,Time with force off target (+0.36),"Recent batches, same strength (+0.35)",Press force wobble (+0.16)
+981,"Recent batches, same strength (+0.37)",SREL wobble (near worst) (+0.12),Press force (mean) (+0.12)
+982,"Recent batches, same strength (+0.38)",Press yield % (+0.13),SREL wobble (near worst) (+0.12)
+983,"Recent batches, same strength (+0.38)",API source 5 (+0.16),Tablet core strength (tensile) (+0.12)
+984,"Recent batches, same strength (+0.38)",Press yield % (+0.17),API source 5 (+0.16)
+985,"Recent batches, same strength (+0.38)",API source 5 (+0.16),Tablet core strength (tensile) (+0.14)
+986,"Recent batches, same strength (+0.38)",API source 5 (+0.16),Tablet core strength (tensile) (+0.15)
+987,"Recent batches, same strength (+0.38)",API source 5 (+0.16),Tablet core strength (tensile) (+0.16)
+988,Tablet strength (mg) (+0.47),Press force (mean) (+0.34),Fill depth (mean) (+0.31)
+989,Tablet strength (mg) (+0.47),Press force (mean) (+0.32),Fill depth (mean) (+0.31)
+990,Tablet strength (mg) (+0.47),Press force (mean) (+0.35),Fill depth (mean) (+0.30)
+991,Tablet strength (mg) (+0.47),Press force (mean) (+0.32),Fill depth (mean) (+0.30)
+992,"Earlier batches, same lactose lot: no data yet (+0.10)","Recent batches, same strength (+0.09)",Batch size (+0.08)
+993,Time with force off target (+0.20),Press force wobble (+0.16),"Earlier batches, same lactose lot: no data yet (+0.10)"
+994,"Earlier batches, same lactose lot: no data yet (+0.10)",Press force (mean) (+0.09),"Recent batches, same strength (+0.09)"
+995,"Earlier batches, same lactose lot: no data yet (+0.10)","Recent batches, same strength (+0.09)",Batch size (+0.08)
+996,Press yield % (+0.13),"Earlier batches, same lactose lot: no data yet (+0.10)","Recent batches, same strength (+0.09)"
+997,Press yield % (+0.12),"Earlier batches, same lactose lot: no data yet (+0.10)","Waste per 1,000 tablets (+0.09)"
+998,"Earlier batches, same lactose lot: no data yet (+0.10)","Waste per 1,000 tablets (+0.10)","Recent batches, same strength (+0.09)"
+999,"Earlier batches, same lactose lot: no data yet (+0.10)","Recent batches, same strength (+0.09)",Batch size (+0.08)
+1000,Press force (mean) (+0.13),"Earlier batches, same lactose lot: no data yet (+0.10)","Recent batches, same strength (+0.10)"
+1001,Tablet core strength (tensile) (+0.19),"Recent batches, same strength (+0.13)","Earlier batches, same lactose lot: no data yet (+0.10)"
+1002,Tablet core strength (tensile) (+0.18),"Recent batches, same strength (+0.13)","Earlier batches, same lactose lot: no data yet (+0.10)"
+1003,Tablet core strength (tensile) (+0.18),"Recent batches, same strength (+0.13)","Earlier batches, same lactose lot: no data yet (+0.10)"
+1004,Press yield % (+0.14),"Recent batches, same strength (+0.13)",Tablet core strength (tensile) (+0.13)
+1005,Tablet core strength (tensile) (+0.16),Press yield % (+0.14),"Recent batches, same strength (+0.13)"

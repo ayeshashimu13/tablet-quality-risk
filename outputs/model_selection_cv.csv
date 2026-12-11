@@ -1,0 +1,30 @@
+stage,model,cv_auc,cv_auc_sd
+B_after_pressing,Logistic (alpha=200),0.72,0.1
+B_after_pressing,Logistic (alpha=100),0.719,0.098
+B_after_pressing,Logistic (alpha=50),0.717,0.099
+C_after_coating,Logistic (alpha=100),0.714,0.098
+C_after_coating,Logistic (alpha=200),0.712,0.102
+C_after_coating,Logistic (alpha=50),0.711,0.099
+-,Baseline: strength,0.71,0.088
+B_after_pressing,Logistic (alpha=20),0.706,0.1
+B_after_pressing,Random forest (leaf=20),0.702,0.111
+-,Baseline: strength + source,0.701,0.118
+C_after_coating,Logistic (alpha=20),0.7,0.097
+B_after_pressing,Random forest (leaf=5),0.698,0.101
+C_after_coating,Random forest (leaf=20),0.698,0.117
+B_after_pressing,Logistic (alpha=5),0.695,0.102
+C_after_coating,Random forest (leaf=5),0.69,0.105
+C_after_coating,Logistic (alpha=5),0.686,0.096
+A_before_pressing,Logistic (alpha=20),0.684,0.064
+A_before_pressing,Logistic (alpha=50),0.68,0.069
+A_before_pressing,Logistic (alpha=100),0.678,0.077
+A_before_pressing,Logistic (alpha=200),0.676,0.085
+A_before_pressing,XGBoost (depth=3),0.674,0.138
+A_before_pressing,Random forest (leaf=20),0.673,0.117
+A_before_pressing,XGBoost (depth=2),0.671,0.146
+B_after_pressing,XGBoost (depth=3),0.669,0.132
+A_before_pressing,Random forest (leaf=5),0.667,0.112
+A_before_pressing,Logistic (alpha=5),0.667,0.059
+B_after_pressing,XGBoost (depth=2),0.664,0.143
+C_after_coating,XGBoost (depth=2),0.662,0.134
+C_after_coating,XGBoost (depth=3),0.657,0.135

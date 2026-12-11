@@ -1,0 +1,4 @@
+moment,features,test AUC,95% low,95% high
+A · before pressing,35,0.648,0.539,0.763
+A + first hour of pressing,48,0.661,0.537,0.773
+B · after pressing,55,0.676,0.542,0.789

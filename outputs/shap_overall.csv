@@ -1,0 +1,68 @@
+,mean_abs_shap
+SMCC filler tap density,0.23562395688006796
+"Earlier batches, same lactose lot: no data yet",0.14159151489926874
+Tablet core strength (tensile),0.1368386329178772
+Tablet strength (mg),0.1338728812700274
+"Earlier batches, same SMCC lot",0.11481350053543751
+"Recent batches, same strength",0.11363616068562653
+API source 5,0.10532006536751273
+Press force (mean),0.10268938296647294
+Press yield %,0.08285819717517126
+Fill depth (mean),0.08283127926068312
+SREL wobble (near worst),0.07596414705456643
+Set tablet height,0.07302586622481556
+API source 3,0.06287836850422296
+"Waste per 1,000 tablets",0.05760197264004209
+Share of time stopped,0.054778096448776986
+SREL wobble (mean),0.054565543151896406
+SMCC filler water,0.051152560079340714
+"Earlier batches, same API lot: no data yet",0.04388651364370283
+Time with force off target,0.04238051490483256
+SMCC filler bulk density,0.040812176379536824
+Lactose on 0.045 mm sieve,0.039560390152219724
+API fine particles (10%),0.0379650698254263
+Ejection force (mean),0.03668043523034537
+Lactose on 0.15 mm sieve,0.03334157421346107
+"No. earlier batches, starch lot",0.032559330834323594
+Press running hours,0.0314988697624589
+API median particle,0.030921880584050467
+Press force wobble,0.030331394680920772
+Tablet weight spread,0.030175669364858985
+"Earlier batches, same SMCC lot: no data yet",0.030087224799922745
+Speed changes per hour,0.02943754734284194
+API impurity L: no data yet,0.027967689855408557
+"No. earlier batches, SMCC lot",0.027524039791091037
+SMCC fine particles (10%),0.025709750825954766
+Batch size,0.02540413964286878
+"Earlier batches, same starch lot",0.023363430830465923
+API water,0.019969699134512412
+Lactose on 0.25 mm sieve,0.01993147795468803
+"Recent batches, same strength: no data yet",0.01974012925043011
+API source 1,0.019354856428372622
+Starch pH,0.016278534203255157
+API purity content,0.016105315469394473
+Start-up waste,0.015604256882201928
+Ran over a weekend,0.015271080637732113
+API source 4,0.01389389346709043
+API fine particles (10%): no data yet,0.01166579691260077
+API coarse particles (90%): no data yet,0.01166579691260077
+API water: no data yet,0.01166579691260077
+API median particle: no data yet,0.01166579691260077
+Lactose water,0.01024518968877309
+"Earlier batches, same starch lot: no data yet",0.00942642796828328
+API coarse particles (90%),0.0077653183153091054
+Punch stiffness (max),0.007730735455934071
+Ejection force (max),0.006770711067302615
+Starch water,0.006111566938227994
+"No. earlier batches, lactose lot",0.005803184286296693
+"Earlier batches, same lactose lot",0.0055881770105794355
+API impurities,0.005034726282448806
+API impurities: no data yet,0.0044350368969054785
+API purity content: no data yet,0.003361765994909932
+"Earlier batches, same API lot",0.0022102386764486313
+Fill depth wobble,0.001560803706524582
+API impurity L,0.001245731014392406
+API source 2,0.001187224808099636
+SMCC median particle,0.0011271940872705241
+SMCC coarse particles (90%),0.0006849004285531178
+"No. earlier batches, API lot",3.7487413999524416e-05

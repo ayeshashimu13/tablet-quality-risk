@@ -1,0 +1,10 @@
+.venv/
+data/raw/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.claude/
+# private planning and study notes
+PLAN.md
+PROGRESS.md
+docs/study_guide.md

@@ -1,0 +1,3 @@
+rule,flagged,weak caught,share of weak caught,caught 95% range,hit rate in flagged,hit rate 95% range,hit rate if random
+Fixed cut-off (p ≥ 0.14),37,13,0.361,18%–57%,0.351,17%–55%,0.171
+Rolling top-20 % of last 50 batches,49,15,0.417,24%–62%,0.306,16%–47%,0.171

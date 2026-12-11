@@ -1,0 +1,11 @@
+stage,model,test_auc,test_avg_precision
+A_before_pressing,Logistic regression,0.662,0.247
+A_before_pressing,Random forest,0.572,0.27
+A_before_pressing,XGBoost,0.589,0.217
+B_after_pressing,Logistic regression,0.7,0.307
+B_after_pressing,Random forest,0.63,0.281
+B_after_pressing,XGBoost,0.592,0.258
+C_after_coating,Logistic regression,0.708,0.318
+C_after_coating,Random forest,0.651,0.288
+C_after_coating,XGBoost,0.596,0.252
+-,Baseline (strength rate),0.613,0.213
